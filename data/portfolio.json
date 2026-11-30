@@ -1,7 +1,7 @@
 {
   "total_capital": 1177660,
   "cash": 1177660,
-  "cash_usd": 3534.61,
+  "cash_usd": 3534.62,
   "margin_value": 1130400,
   "risk_pct": 0.01,
   "positions": [
@@ -10,7 +10,7 @@
       "currency": "USD",
       "shares": 12,
       "avg_price": 145.7766,
-      "current_value": 1592.52,
+      "current_value": 1614.0,
       "kiwoom_stk_cd": "SPCX",
       "entry_date": "2026-07-10",
       "trailing_stop": 134.82,
@@ -897,9 +897,21 @@
       "kiwoom_stk_cd": "ABBV",
       "kiwoom_fee_usd": 3.0,
       "pnl": 133.04
+    },
+    {
+      "date": "2026-11-30",
+      "action": "BUY",
+      "asset": "SPCX",
+      "currency": "USD",
+      "shares": 1,
+      "price": 121.5,
+      "reason": "키움 자동 동기화 (스페이스X)",
+      "kiwoom_deal_no": "000000001",
+      "kiwoom_stk_cd": "SPCX",
+      "kiwoom_fee_usd": 0.3
     }
   ],
-  "total_capital_usd": 5127.13,
+  "total_capital_usd": 5148.62,
   "last_updated": "2026-07-21T14:31:31.782439",
   "base_capital": 3085500,
   "base_capital_usd": 5113.19

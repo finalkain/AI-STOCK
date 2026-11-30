@@ -290,5 +290,29 @@
  "121600.KQ": {
   "sector": "Basic Materials",
   "industry": "Specialty Chemicals"
+ },
+ "437730.KQ": {
+  "sector": "Industrials",
+  "industry": "Electrical Equipment & Parts"
+ },
+ "281820.KS": {
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials"
+ },
+ "060720.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "011560.KQ": {
+  "sector": "Industrials",
+  "industry": "Engineering & Construction"
+ },
+ "COP": {
+  "sector": "Energy",
+  "industry": "Oil & Gas E&P"
+ },
+ "PANW": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
  }
 }

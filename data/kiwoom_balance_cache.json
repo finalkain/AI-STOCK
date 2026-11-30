@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-27T16:30:05",
+  "fetched_at": "2026-11-30T10:21:42",
   "cash_krw": 1177660,
-  "cash_usd": 3534.61,
+  "cash_usd": 3534.62,
   "holdings": [],
   "us_holdings": [
     {
@@ -9,31 +9,31 @@
       "crnc_code": "USD",
       "stk_cd": "SPCX",
       "frgn_stk_nm": "스페이스X",
-      "qty": "000000000011",
+      "qty": "000000000012",
       "poss_qty": "000000000012",
       "sell_alowq": "000000000012",
       "pred_cntr_sellq": "000000000000",
-      "pred_cntr_buyq": "000000000001",
+      "pred_cntr_buyq": "000000000000",
       "tdy_cntr_sellq": "000000000000",
       "tdy_cntr_buyq": "000000000000",
       "frgn_stk_book_uv": "145.7766",
-      "now_pric": "132.7100",
-      "evlt_amt": "1592.5200",
-      "pl_amt": "-165.1500",
-      "pl_rt": "-9.44",
-      "evlt_amt_krw": "000002139550",
-      "pl_amt_krw": "-00000221879",
+      "now_pric": "134.5000",
+      "evlt_amt": "1614.0000",
+      "pl_amt": "-143.7200",
+      "pl_rt": "-8.21",
+      "evlt_amt_krw": "000002153156",
+      "pl_amt_krw": "-00000191729",
       "natn_nm": "미국",
-      "exch_rate": "1343.50",
-      "frgn_stk_book_uv_krw": "000000195850",
-      "now_pric_krw": "000000178295",
+      "exch_rate": "1334.05",
+      "frgn_stk_book_uv_krw": "000000194473",
+      "now_pric_krw": "000000179429",
       "frgn_stk_book_amt": "1749.3200",
-      "frgn_stk_book_amt_krw": "000002350211"
+      "frgn_stk_book_amt_krw": "000002333680"
     }
   ],
   "raw": {
     "prsm_dpst_aset_amt": 1177660,
     "entr": 641214,
-    "us_tot_evlt_amt": 1592.52
+    "us_tot_evlt_amt": 1614.0
   }
 }
