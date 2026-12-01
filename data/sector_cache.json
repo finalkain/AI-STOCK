@@ -314,5 +314,25 @@
  "PANW": {
   "sector": "Technology",
   "industry": "Software - Infrastructure"
+ },
+ "456010.KQ": {
+  "sector": "Technology",
+  "industry": "Semiconductors"
+ },
+ "192440.KQ": {
+  "sector": "Technology",
+  "industry": "Consumer Electronics"
+ },
+ "036540.KQ": {
+  "sector": "Technology",
+  "industry": "Semiconductors"
+ },
+ "089890.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "NET": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
  }
 }
