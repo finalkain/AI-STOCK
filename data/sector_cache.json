@@ -334,5 +334,25 @@
  "NET": {
   "sector": "Technology",
   "industry": "Software - Infrastructure"
+ },
+ "204610.KQ": {
+  "sector": "Communication Services",
+  "industry": "Electronic Gaming & Multimedia"
+ },
+ "000500.KS": {
+  "sector": "Technology",
+  "industry": "Communication Equipment"
+ },
+ "053610.KQ": {
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials"
+ },
+ "010280.KQ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "GE": {
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense"
  }
 }

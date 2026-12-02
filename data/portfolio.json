@@ -10,7 +10,7 @@
       "currency": "USD",
       "shares": 12,
       "avg_price": 145.7766,
-      "current_value": 1652.28,
+      "current_value": 1618.32,
       "kiwoom_stk_cd": "SPCX",
       "entry_date": "2026-07-10",
       "trailing_stop": 134.82,
@@ -922,7 +922,7 @@
       "kiwoom_fee_usd": 0.3
     }
   ],
-  "total_capital_usd": 5186.9,
+  "total_capital_usd": 5152.94,
   "last_updated": "2026-07-21T14:31:31.782439",
   "base_capital": 3085500,
   "base_capital_usd": 5113.19
