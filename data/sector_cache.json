@@ -354,5 +354,25 @@
  "GE": {
   "sector": "Industrials",
   "industry": "Aerospace & Defense"
+ },
+ "356680.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Application"
+ },
+ "086670.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "100120.KQ": {
+  "sector": "Healthcare",
+  "industry": "Medical Devices"
+ },
+ "141000.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "356860.KQ": {
+  "sector": "Technology",
+  "industry": "Semiconductors"
  }
 }
