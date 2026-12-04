@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T16:30:06",
+  "fetched_at": "2026-12-04T16:30:08",
   "cash_krw": 1177660,
   "cash_usd": 3534.62,
   "holdings": [],
@@ -17,23 +17,23 @@
       "tdy_cntr_sellq": "000000000000",
       "tdy_cntr_buyq": "000000000000",
       "frgn_stk_book_uv": "145.7766",
-      "now_pric": "139.9100",
-      "evlt_amt": "1678.9200",
-      "pl_amt": "-78.9700",
-      "pl_rt": "-4.51",
-      "evlt_amt_krw": "000002228682",
-      "pl_amt_krw": "-00000104828",
+      "now_pric": "134.9000",
+      "evlt_amt": "1618.8000",
+      "pl_amt": "-138.9400",
+      "pl_rt": "-7.94",
+      "evlt_amt_krw": "000002137301",
+      "pl_amt_krw": "-00000183442",
       "natn_nm": "미국",
-      "exch_rate": "1327.45",
-      "frgn_stk_book_uv_krw": "000000193511",
-      "now_pric_krw": "000000185723",
+      "exch_rate": "1320.30",
+      "frgn_stk_book_uv_krw": "000000192468",
+      "now_pric_krw": "000000178108",
       "frgn_stk_book_amt": "1749.3200",
-      "frgn_stk_book_amt_krw": "000002322134"
+      "frgn_stk_book_amt_krw": "000002309627"
     }
   ],
   "raw": {
     "prsm_dpst_aset_amt": 1177660,
     "entr": 1177660,
-    "us_tot_evlt_amt": 1678.92
+    "us_tot_evlt_amt": 1618.8
   }
 }

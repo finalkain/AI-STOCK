@@ -374,5 +374,25 @@
  "356860.KQ": {
   "sector": "Technology",
   "industry": "Semiconductors"
+ },
+ "053300.KQ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "203650.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
+ },
+ "086790.KS": {
+  "sector": "Financial Services",
+  "industry": "Banks - Regional"
+ },
+ "CRWD": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
+ },
+ "RTX": {
+  "sector": "Industrials",
+  "industry": "Aerospace & Defense"
  }
 }
