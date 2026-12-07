@@ -394,5 +394,9 @@
  "RTX": {
   "sector": "Industrials",
   "industry": "Aerospace & Defense"
+ },
+ "MRK": {
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General"
  }
 }
