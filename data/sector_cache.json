@@ -398,5 +398,57 @@
  "MRK": {
   "sector": "Healthcare",
   "industry": "Drug Manufacturers - General"
+ },
+ "443670.KQ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "244920.KS": {
+  "sector": "Financial Services",
+  "industry": "Insurance - Diversified"
+ },
+ "158430.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Application"
+ },
+ "054920.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "001800.KS": {
+  "sector": "Consumer Defensive",
+  "industry": "Confectioners"
+ },
+ "013990.KQ": {
+  "sector": "Consumer Cyclical",
+  "industry": "Apparel Manufacturing"
+ },
+ "018260.KS": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "042500.KQ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "005830.KS": {
+  "sector": "Financial Services",
+  "industry": "Insurance - Property & Casualty"
+ },
+ "017890.KQ": {
+  "sector": "Basic Materials",
+  "industry": "Chemicals"
+ },
+ "001230.KS": {
+  "sector": "Basic Materials",
+  "industry": "Steel"
+ },
+ "038680.KQ": {
+  "sector": "Technology",
+  "industry": "Communication Equipment"
+ },
+ "122990.KQ": {
+  "sector": "Technology",
+  "industry": "Electronic Components"
  }
 }
