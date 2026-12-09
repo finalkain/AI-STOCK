@@ -450,5 +450,41 @@
  "122990.KQ": {
   "sector": "Technology",
   "industry": "Electronic Components"
+ },
+ "041460.KQ": {
+  "sector": "Industrials",
+  "industry": "Security & Protection Services"
+ },
+ "465480.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
+ },
+ "004690.KS": {
+  "sector": "Utilities",
+  "industry": "Utilities - Regulated Gas"
+ },
+ "192250.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
+ },
+ "009420.KS": {
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic"
+ },
+ "021240.KS": {
+  "sector": "Consumer Cyclical",
+  "industry": "Furnishings, Fixtures & Appliances"
+ },
+ "316140.KS": {
+  "sector": "Financial Services",
+  "industry": "Banks - Regional"
+ },
+ "028670.KS": {
+  "sector": "Industrials",
+  "industry": "Marine Shipping"
+ },
+ "041960.KQ": {
+  "sector": "",
+  "industry": ""
  }
 }
