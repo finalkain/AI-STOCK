@@ -486,5 +486,21 @@
  "041960.KQ": {
   "sector": "",
   "industry": ""
+ },
+ "212560.KQ": {
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts"
+ },
+ "001540.KQ": {
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic"
+ },
+ "006360.KS": {
+  "sector": "Industrials",
+  "industry": "Engineering & Construction"
+ },
+ "PLTR": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
  }
 }
