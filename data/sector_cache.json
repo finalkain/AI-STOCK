@@ -502,5 +502,13 @@
  "PLTR": {
   "sector": "Technology",
   "industry": "Software - Infrastructure"
+ },
+ "204620.KQ": {
+  "sector": "Industrials",
+  "industry": "Specialty Business Services"
+ },
+ "027410.KS": {
+  "sector": "Basic Materials",
+  "industry": "Specialty Chemicals"
  }
 }
