@@ -510,5 +510,9 @@
  "027410.KS": {
   "sector": "Basic Materials",
   "industry": "Specialty Chemicals"
+ },
+ "META": {
+  "sector": "Communication Services",
+  "industry": "Internet Content & Information"
  }
 }
