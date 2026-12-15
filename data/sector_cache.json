@@ -514,5 +514,41 @@
  "META": {
   "sector": "Communication Services",
   "industry": "Internet Content & Information"
+ },
+ "010640.KS": {
+  "sector": "Basic Materials",
+  "industry": "Specialty Chemicals"
+ },
+ "273060.KQ": {
+  "sector": "Communication Services",
+  "industry": "Advertising Agencies"
+ },
+ "298690.KS": {
+  "sector": "Industrials",
+  "industry": "Airlines"
+ },
+ "044820.KS": {
+  "sector": "Consumer Defensive",
+  "industry": "Packaged Foods"
+ },
+ "290270.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Application"
+ },
+ "041520.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "294570.KQ": {
+  "sector": "Technology",
+  "industry": "Information Technology Services"
+ },
+ "039830.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "411080.KQ": {
+  "sector": "",
+  "industry": ""
  }
 }
