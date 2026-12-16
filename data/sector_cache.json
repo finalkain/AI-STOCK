@@ -550,5 +550,29 @@
  "411080.KQ": {
   "sector": "",
   "industry": ""
+ },
+ "000700.KS": {
+  "sector": "Industrials",
+  "industry": "Marine Shipping"
+ },
+ "077500.KS": {
+  "sector": "Technology",
+  "industry": "Electronics & Computer Distribution"
+ },
+ "208640.KQ": {
+  "sector": "Communication Services",
+  "industry": "Electronic Gaming & Multimedia"
+ },
+ "053260.KQ": {
+  "sector": "Basic Materials",
+  "industry": "Steel"
+ },
+ "006120.KS": {
+  "sector": "Energy",
+  "industry": "Oil & Gas Refining & Marketing"
+ },
+ "059090.KQ": {
+  "sector": "Technology",
+  "industry": "Semiconductor Equipment & Materials"
  }
 }
