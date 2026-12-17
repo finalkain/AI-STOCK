@@ -574,5 +574,25 @@
  "059090.KQ": {
   "sector": "Technology",
   "industry": "Semiconductor Equipment & Materials"
+ },
+ "122350.KQ": {
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts"
+ },
+ "131090.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Infrastructure"
+ },
+ "129920.KQ": {
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery"
+ },
+ "001450.KS": {
+  "sector": "Financial Services",
+  "industry": "Insurance - Property & Casualty"
+ },
+ "122640.KQ": {
+  "sector": "Industrials",
+  "industry": "Specialty Industrial Machinery"
  }
 }
