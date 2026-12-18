@@ -1,5 +1,5 @@
 {
-  "total_capital": 1182140,
+  "total_capital": 1180044,
   "cash": 647790,
   "cash_usd": 3534.62,
   "margin_value": 1130400,
@@ -10,7 +10,7 @@
       "currency": "KRW",
       "shares": 3,
       "avg_price": 176600,
-      "current_value": 535500,
+      "current_value": 533400,
       "kiwoom_stk_cd": "A005930",
       "entry_date": "2026-11-25",
       "trailing_stop": 0,
@@ -21,7 +21,7 @@
       "currency": "USD",
       "shares": 12,
       "avg_price": 145.7766,
-      "current_value": 1780.32,
+      "current_value": 1814.04,
       "kiwoom_stk_cd": "SPCX",
       "entry_date": "2026-07-10",
       "trailing_stop": 134.82,
@@ -931,9 +931,20 @@
       "kiwoom_deal_no": "000000001",
       "kiwoom_stk_cd": "SPCX",
       "kiwoom_fee_usd": 0.3
+    },
+    {
+      "date": "2026-12-11",
+      "action": "BUY",
+      "asset": "삼성전자",
+      "currency": "KRW",
+      "shares": 3,
+      "price": 176600,
+      "reason": "키움 자동 동기화",
+      "kiwoom_ord_no": "0571249",
+      "kiwoom_stk_cd": "A005930"
     }
   ],
-  "total_capital_usd": 5314.94,
+  "total_capital_usd": 5348.66,
   "last_updated": "2026-07-21T14:31:31.782439",
   "base_capital": 3085500,
   "base_capital_usd": 5113.19
