@@ -1,5 +1,5 @@
 {
-  "total_capital": 1184536,
+  "total_capital": 1202500,
   "cash": 647790,
   "cash_usd": 3534.62,
   "margin_value": 1130400,
@@ -10,7 +10,7 @@
       "currency": "KRW",
       "shares": 3,
       "avg_price": 176600,
-      "current_value": 537900,
+      "current_value": 555900,
       "kiwoom_stk_cd": "A005930",
       "entry_date": "2026-11-25",
       "trailing_stop": 0,
@@ -21,7 +21,7 @@
       "currency": "USD",
       "shares": 12,
       "avg_price": 145.7766,
-      "current_value": 1847.64,
+      "current_value": 1870.2,
       "kiwoom_stk_cd": "SPCX",
       "entry_date": "2026-07-10",
       "trailing_stop": 134.82,
@@ -944,7 +944,7 @@
       "kiwoom_stk_cd": "A005930"
     }
   ],
-  "total_capital_usd": 5382.26,
+  "total_capital_usd": 5404.82,
   "last_updated": "2026-07-21T14:31:31.782439",
   "base_capital": 3085500,
   "base_capital_usd": 5113.19
