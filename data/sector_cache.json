@@ -598,5 +598,41 @@
  "049480.KQ": {
   "sector": "",
   "industry": ""
+ },
+ "208350.KQ": {
+  "sector": "Technology",
+  "industry": "Software - Application"
+ },
+ "038290.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "001080.KS": {
+  "sector": "Basic Materials",
+  "industry": "Steel"
+ },
+ "115440.KQ": {
+  "sector": "Technology",
+  "industry": "Communication Equipment"
+ },
+ "002870.KS": {
+  "sector": "Consumer Cyclical",
+  "industry": "Packaging & Containers"
+ },
+ "007340.KS": {
+  "sector": "Consumer Cyclical",
+  "industry": "Auto Parts"
+ },
+ "181710.KS": {
+  "sector": "Communication Services",
+  "industry": "Electronic Gaming & Multimedia"
+ },
+ "009450.KS": {
+  "sector": "Industrials",
+  "industry": "Building Products & Equipment"
+ },
+ "000370.KS": {
+  "sector": "Financial Services",
+  "industry": "Insurance - Property & Casualty"
  }
 }
