@@ -642,5 +642,41 @@
  "000810.KS": {
   "sector": "Financial Services",
   "industry": "Insurance - Property & Casualty"
+ },
+ "950200.KQ": {
+  "sector": "Healthcare",
+  "industry": "Diagnostics & Research"
+ },
+ "086040.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "489460.KQ": {
+  "sector": "Healthcare",
+  "industry": "Medical Instruments & Supplies"
+ },
+ "032620.KQ": {
+  "sector": "",
+  "industry": ""
+ },
+ "460470.KQ": {
+  "sector": "Healthcare",
+  "industry": "Medical Devices"
+ },
+ "094840.KQ": {
+  "sector": "Technology",
+  "industry": "Scientific & Technical Instruments"
+ },
+ "170920.KQ": {
+  "sector": "Basic Materials",
+  "industry": "Specialty Chemicals"
+ },
+ "204270.KQ": {
+  "sector": "Technology",
+  "industry": "Electronic Components"
+ },
+ "079650.KQ": {
+  "sector": "",
+  "industry": ""
  }
 }
